@@ -3,6 +3,21 @@
  "publisher": "RNS",
  "versions": [
   {
+   "version": "2.2.0",
+   "date": "2026-12-28",
+   "title": "Relatório de situação em PDF",
+   "notes": [
+    "Relatórios: O retrato do projeto em PDF, para enviar ao cliente: situação, prazo, o que foi feito, o que vem a seguir, problemas e o que depende dele.",
+    "Histórico de relatórios: Cada relatório emitido recebe um número e guarda os dados daquele dia. O que o cliente recebeu não muda depois.",
+    "Envio por e-mail: Com o E-mail de envio configurado, o PDF vai anexado para os gestores, as partes interessadas ou quem você informar. A tela mostra se cada envio deu certo.",
+    "Horas e riscos: Ficam fora do relatório até você marcar. Sem a seção Horas, o contrato não aparece em lugar nenhum."
+   ],
+   "publisher": "RNS",
+   "url": "https://github.com/ranieresilva2020/intelligenceprojectpub/releases/download/v2.2.0/intelligenceProject-2.2.0.zip",
+   "size": 3898902,
+   "sha256": "70a315be0b6c34c76d80cd8326ef5d246009ed14c1a033360fd6bc2259757b5e"
+  },
+  {
    "version": "2.1.0",
    "date": "2026-12-28",
    "title": "Documentos controlados",
