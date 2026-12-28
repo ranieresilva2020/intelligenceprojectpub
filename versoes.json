@@ -3,6 +3,26 @@
  "publisher": "RNS",
  "versions": [
   {
+   "version": "2.1.0",
+   "date": "2026-12-28",
+   "title": "Documentos controlados",
+   "notes": [
+    "Documentos: POPs, protocolos, políticas, instruções e manuais com código, versão, responsável, aprovação e validade. O texto é escrito no sistema ou fica em um arquivo anexado.",
+    "Versões: Uma versão aprovada não pode ser alterada. Corrigir é criar outra, e a anterior continua valendo até a nova ser aprovada.",
+    "Ciência: Lista de quem precisa conhecer o documento, por setor, com impressão para assinar. Quem tem acesso ao sistema confirma a leitura por conta própria.",
+    "Adesão: Conferência por amostragem em cada setor, com a comparação entre uma conferência e outra.",
+    "Alertas e Radar: Avisos de documento vencido ou perto de vencer, aprovação parada, ciência pendente e baixa adesão. Os de validade continuam depois que o projeto é encerrado.",
+    "Todos os documentos: Uma página com os documentos de todos os projetos a que você tem acesso.",
+    "Guia: As práticas de POP passam a ser conferidas pelos documentos: aprovação, responsável, ciência e adesão.",
+    "Modelos e cópia de projetos: O texto dos documentos pode ir junto, como rascunho.",
+    "Telas estreitas: As abas e as etapas do Guia se ajustam à largura da janela, sem barra de rolagem."
+   ],
+   "publisher": "RNS",
+   "url": "https://github.com/ranieresilva2020/intelligenceprojectpub/releases/download/v2.1.0/intelligenceProject-2.1.0.zip",
+   "size": 3746012,
+   "sha256": "aa0bfad0760945973f9c187106451456c7393255f913c4af7ab942c2bf6b9293"
+  },
+  {
    "version": "2.0.0",
    "date": "2026-12-28",
    "title": "Guia para qualquer implantação, com riscos",
