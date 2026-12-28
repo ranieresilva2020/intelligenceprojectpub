@@ -3,6 +3,21 @@
  "publisher": "RNS",
  "versions": [
   {
+   "version": "1.9.0",
+   "date": "2026-12-28",
+   "title": "Modelos, sugestões e indicadores",
+   "notes": [
+    "Modelos de projeto: Um projeto que deu certo vira modelo, e o próximo começa com módulos, atividades, fases, dependências e datas prontos.",
+    "Duplicar projeto: Copia a estrutura de um projeto. Horas, comentários, anexos e histórico não vão.",
+    "Sugestões: O sistema aponta atividades que os projetos parecidos têm e estimativas para preencher. Nada é criado sem a sua confirmação.",
+    "Indicadores: Entregas no prazo, atraso médio, horas, intercorrências e previsão de entrega, somando os projetos."
+   ],
+   "publisher": "RNS",
+   "url": "https://github.com/ranieresilva2020/intelligenceprojectpub/releases/download/v1.9.0/intelligenceProject-1.9.0.zip",
+   "size": 3030461,
+   "sha256": "b3b41a88395605afb818abc452c1d8465fcf7f3fc52df3e58ebb38ccf6a31105"
+  },
+  {
    "version": "1.8.1",
    "date": "2026-12-28",
    "title": "Busca de versões pela internet",
