@@ -3,6 +3,22 @@
  "publisher": "RNS",
  "versions": [
   {
+   "version": "2.0.0",
+   "date": "2026-12-28",
+   "title": "Guia para qualquer implantação, com riscos",
+   "notes": [
+    "Guia: O caminho em cinco etapas para implantar sistema, POP, processo, serviço, norma, unidade, equipamento ou mudança organizacional. As práticas se apoiam em PMBOK, ITIL e COBIT.",
+    "Radar: Sinais de problema encontrados nos dados do projeto, com o que fazer. Os mais importantes aparecem no Painel.",
+    "Riscos: Lista de problemas conhecidos por tipo de projeto, com causa, sinal de alerta, prevenção e plano B. O risco que acontece vira intercorrência.",
+    "Termo, partes interessadas, mudanças e lições: Objetivo, metas com valor de hoje, quem decide, pedidos de mudança com decisão registrada e lições para os próximos projetos.",
+    "Tipos de projeto: Sete tipos novos: POP ou protocolo, processo, serviço, norma ou acreditação, unidade ou setor, equipamento e mudança organizacional. O menu e o checklist de entrada em uso acompanham o tipo."
+   ],
+   "publisher": "RNS",
+   "url": "https://github.com/ranieresilva2020/intelligenceprojectpub/releases/download/v2.0.0/intelligenceProject-2.0.0.zip",
+   "size": 3436282,
+   "sha256": "9d72d7c8d8c578bdf5978a2f97462e791b90ef9cc4b2cb9fd927d698f6668deb"
+  },
+  {
    "version": "1.9.0",
    "date": "2026-12-28",
    "title": "Modelos, sugestões e indicadores",
