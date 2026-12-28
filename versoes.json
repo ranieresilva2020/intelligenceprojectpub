@@ -1,0 +1,19 @@
+{
+ "product": "intelligenceProject",
+ "publisher": "RNS",
+ "versions": [
+  {
+   "version": "1.8.1",
+   "date": "2026-12-28",
+   "title": "Busca de versões pela internet",
+   "notes": [
+    "Atualização: O sistema procura sozinho a versão nova publicada por RNS, avisa o administrador e baixa pela tela.",
+    "Academy: A busca procura também dentro das etapas de cada tutorial."
+   ],
+   "publisher": "RNS",
+   "url": "https://github.com/ranieresilva2020/intelligenceprojectpub/releases/download/v1.8.1/intelligenceProject-1.8.1.zip",
+   "size": 2795999,
+   "sha256": "47e817a67c93d366b47de36726d799c5fd04f4ee75febb7c5bf007b96aabee4d"
+  }
+ ]
+}
