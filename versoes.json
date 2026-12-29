@@ -3,6 +3,22 @@
  "publisher": "RNS",
  "versions": [
   {
+   "version": "2.4.0",
+   "date": "2026-12-29",
+   "title": "Pesquisa de satisfação",
+   "notes": [
+    "Satisfação: Pergunte a quem usa como foi a implantação. A pessoa responde por um link, no computador ou no celular, sem usuário nem senha.",
+    "Formulário em papel: Imprima o formulário para quem não usa computador e lance as respostas depois.",
+    "Virar lição: Uma nota baixa ou um comentário vira lição aprendida e aparece para os próximos projetos do mesmo tipo.",
+    "Radar: Avisa quando a operação assistida termina sem pesquisa e quando a satisfação está baixa.",
+    "Indicadores e Relatórios: Os Indicadores somam a satisfação dos projetos. O relatório ao cliente ganhou a seção Satisfação, que você marca se quiser."
+   ],
+   "publisher": "RNS",
+   "url": "https://github.com/ranieresilva2020/intelligenceprojectpub/releases/download/v2.4.0/intelligenceProject-2.4.0.zip",
+   "size": 4232626,
+   "sha256": "c66a508574dc661292cdd475df9a18fad54df378c9c5a6a97b3e0471e0e9953d"
+  },
+  {
    "version": "2.3.0",
    "date": "2026-12-29",
    "title": "Capacidade da equipe",
