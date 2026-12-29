@@ -3,6 +3,22 @@
  "publisher": "RNS",
  "versions": [
   {
+   "version": "2.6.0",
+   "date": "2026-12-29",
+   "title": "Acompanhamento do cliente por link",
+   "notes": [
+    "Link do cliente: O cliente abre a situação do projeto por um link, no computador ou no celular, sem usuário nem senha.",
+    "Controle do que aparece: O administrador do projeto escolhe o que mostrar, até quando vale, e pode ver antes como o cliente vê. Os textos internos da equipe nunca aparecem.",
+    "Desligar na hora: Faça um link para cada pessoa ou grupo. A lista mostra se foi aberto, e o acesso pode ser cortado a qualquer momento.",
+    "Relatórios: Se você permitir, o cliente baixa em PDF, na mesma página, os relatórios já emitidos.",
+    "Manual: O arquivo LEIA-ME foi revisto, sem os trechos repetidos."
+   ],
+   "publisher": "RNS",
+   "url": "https://github.com/ranieresilva2020/intelligenceprojectpub/releases/download/v2.6.0/intelligenceProject-2.6.0.zip",
+   "size": 4688191,
+   "sha256": "289c9f589fe7ebd2500c22a985ace0bed256ea3bd36d708d77a4f6e9824082a6"
+  },
+  {
    "version": "2.5.0",
    "date": "2026-12-29",
    "title": "Problemas que se repetem",
