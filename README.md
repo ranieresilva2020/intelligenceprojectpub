@@ -1,6 +1,6 @@
 # intelligenceProject
 
-Versões do intelligenceProject, gestão inteligente de implantação.
+Versões do intelligenceProject, plataforma inteligente de gestão de projetos.
 
 Cada pacote é assinado por RNS. O sistema confere a assinatura e recusa o que não confere. Atualize por **Administração › Atualização**.
 
