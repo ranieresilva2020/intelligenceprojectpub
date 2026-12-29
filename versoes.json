@@ -3,6 +3,21 @@
  "publisher": "RNS",
  "versions": [
   {
+   "version": "2.3.0",
+   "date": "2026-12-29",
+   "title": "Capacidade da equipe",
+   "notes": [
+    "Capacidade: Mostra, semana a semana, quanto cada pessoa tem para fazer, somando os projetos, e quanto tempo ela tem.",
+    "Passar atividade: Na janela da pessoa, passe uma atividade para outro colaborador do mesmo projeto. A lista mostra a quanto cada um chegaria.",
+    "Disponibilidade: Informe as horas por semana de cada pessoa e os períodos fora, como férias. Quem não tem valor próprio usa o padrão.",
+    "Alertas: O gestor recebe aviso quando alguém da equipe não tem tempo para o que está previsto nas próximas quatro semanas. Dá para desligar nas regras de cada projeto."
+   ],
+   "publisher": "RNS",
+   "url": "https://github.com/ranieresilva2020/intelligenceprojectpub/releases/download/v2.3.0/intelligenceProject-2.3.0.zip",
+   "size": 4085509,
+   "sha256": "32130abd1e2ea7a960d7a708b59046f29a6cbbf03d6fe3c9831e0c95a68fcfb0"
+  },
+  {
    "version": "2.2.0",
    "date": "2026-12-28",
    "title": "Relatório de situação em PDF",
