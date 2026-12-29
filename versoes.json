@@ -3,6 +3,22 @@
  "publisher": "RNS",
  "versions": [
   {
+   "version": "2.5.0",
+   "date": "2026-12-29",
+   "title": "Problemas que se repetem",
+   "notes": [
+    "Intercorrências: Ao descrever um problema, o sistema mostra casos parecidos que já aconteceram e a solução usada. Um clique leva a solução ao plano de ação.",
+    "Problemas e soluções: Página nova para procurar uma solução em todos os projetos a que você tem acesso e ver quais problemas mais se repetem.",
+    "Alertas: Os gestores são avisados quando um problema parece com outro que já aconteceu. O aviso não cita outros projetos pelo nome.",
+    "Capacidade: Os feriados nacionais são descontados do tempo de cada pessoa. O administrador geral inclui os do estado, da cidade e da empresa.",
+    "Apresentação: O sistema passa a usar a frase do intelligenceProject: Inteligência que antecipa. Gestão que entrega."
+   ],
+   "publisher": "RNS",
+   "url": "https://github.com/ranieresilva2020/intelligenceprojectpub/releases/download/v2.5.0/intelligenceProject-2.5.0.zip",
+   "size": 4483822,
+   "sha256": "a1c8370e75af1da81c71146083e83b3daaade213f651328454ce261c14f57819"
+  },
+  {
    "version": "2.4.0",
    "date": "2026-12-29",
    "title": "Pesquisa de satisfação",
