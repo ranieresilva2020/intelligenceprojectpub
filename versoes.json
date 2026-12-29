@@ -3,6 +3,21 @@
  "publisher": "RNS",
  "versions": [
   {
+   "version": "2.6.1",
+   "date": "2026-12-29",
+   "title": "Acesso pela internet mais seguro",
+   "notes": [
+    "Acesso pela internet: Página nova na Administração para informar o endereço com HTTPS e o proxy feitos pela TI. Os links do cliente e da pesquisa passam a usar esse endereço.",
+    "Só o necessário fica aberto: Por esse endereço, só abrem o link do cliente e a pesquisa. O login e o resto respondem como página que não existe, mesmo se o filtro da TI falhar.",
+    "Limite de tentativas: O sistema reconhece cada visitante atrás do proxy. Quem erra o link muitas vezes é barrado sozinho, sem bloquear os outros clientes.",
+    "E-mails e manual: Os e-mails passam a usar a frase nova do intelligenceProject, e o manual ganhou a parte de acesso pela internet."
+   ],
+   "publisher": "RNS",
+   "url": "https://github.com/ranieresilva2020/intelligenceprojectpub/releases/download/v2.6.1/intelligenceProject-2.6.1.zip",
+   "size": 4758786,
+   "sha256": "ec69df42d222924d30f008df756615496acd101f890586c1a1ee51794d831284"
+  },
+  {
    "version": "2.6.0",
    "date": "2026-12-29",
    "title": "Acompanhamento do cliente por link",
